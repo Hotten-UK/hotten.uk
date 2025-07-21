@@ -1,2 +1,2 @@
-# hottentechnology.com
-Main website for Hotten Technology Group.
+# hotten.uk
+Main website for Hotten UK.
