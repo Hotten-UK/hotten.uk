@@ -7,11 +7,11 @@
     <title>Hotten UK</title>
 </svelte:head>
 
-<HeroTitle title="Hotten UK" subtitle="Part of Hotten Technology Group"/>
+<HeroTitle title="Hotten UK" subtitle="Part of Hotten Technology"/>
 <section class="content">
     <div class="gweb-text-layout">
         <p>
-            Hotten UK is the personal website hosting provider for family and friends. This service also providers the web design used across Hotten Technology sites.
+            Hotten UK is the personal website hosting provider for family and friends. This service also provides the web design used across Hotten Technology sites.
         </p>
         <h2>Our services</h2>
         <ul class="gweb-link-black">
