@@ -1,22 +1,23 @@
-<script lang="ts">
-    import { HeroTitle, BackBreadcrum } from '@gxorge/gweb';
-</script>    
-
 <svelte:head>
     <title>Hotten UK</title>
 </svelte:head>
 
-<HeroTitle title="Hotten UK" subtitle="Part of Hotten Technology"/>
-<section class="content">
-    <div class="gweb-text-layout">
-        <p>
-            Hotten UK is the personal website hosting provider for family and friends. This service also provides the web design used across Hotten Technology sites.
-        </p>
-        <h2>Our services</h2>
-        <ul class="gweb-link-black">
-            <li><a href="https://github.com/gxorge/gweb3">gweb3 web design and aesthetic</a></li>
-            <li><a href="https://george.hotten.uk">George's personal and educational suite</a></li>
-            <li><a href="https://hottentechnology.com">Hotten Technology landing sites design (such as hotten.cloud)</a></li>
-        </ul>
+<div class="is-flex is-justify-content-center is-align-items-center" style="min-height: 100vh;">
+  <section class="hero centre-hero" style="background-color: #0ba596;">
+    <div class="hero-body">
+      <h1 class="title">Hotten UK</h1>
+      <h2 role="doc-subtitle" class="subtitle" style="color: white">Web design and hosting for Hotten Technology</h2>
     </div>
-</section>
+  </section>
+</div>
+
+<style>
+  .centre-hero {
+    width: 100%;
+  }
+  @media screen and (min-width: 1024px) {
+    .centre-hero {
+      width: 50%;
+    }
+  }
+</style>
